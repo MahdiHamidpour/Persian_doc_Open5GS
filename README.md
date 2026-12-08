@@ -1,1 +1,1 @@
-# -open5gs
+# مستند open5gs
